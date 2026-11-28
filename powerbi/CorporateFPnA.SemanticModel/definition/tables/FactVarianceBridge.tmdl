@@ -1,0 +1,63 @@
+table FactVarianceBridge
+	lineageTag: 847ddd88-c2cf-563c-a407-ffcb3bbadf4d
+
+	column company_key
+		dataType: int64
+		isHidden
+		lineageTag: 23808cbe-9ab9-5e92-aec7-ea050f97887c
+		summarizeBy: none
+		sourceColumn: company_key
+
+	column date_key
+		dataType: int64
+		isHidden
+		lineageTag: 64f2bfe5-0ee2-54c0-922b-d99da86e74e8
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column fiscal_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 481b68fd-7d61-5c0f-87ea-800adf76c8af
+		summarizeBy: none
+		sourceColumn: fiscal_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 14bbe732-413f-5119-acf7-700a729ae3a4
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+	column step_order
+		dataType: int64
+		isHidden
+		lineageTag: 839da73e-6475-5afc-abd1-569471f84ee2
+		summarizeBy: none
+		sourceColumn: step_order
+
+	column bridge_step
+		dataType: string
+		lineageTag: 28d951ed-e62f-56ee-80d5-4e104a829e70
+		summarizeBy: none
+		sortByColumn: step_order
+		sourceColumn: bridge_step
+
+	column amount_usd_m
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: a2ec664b-5c03-568b-bd06-a1b8e44aab90
+		summarizeBy: sum
+		sourceColumn: amount_usd_m
+
+	partition FactVarianceBridge = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("localhost\SQLEXPRESS", "CorporateFPnA"),
+					Data = Source{[Schema="pbi",Item="FactVarianceBridge"]}[Data]
+				in
+					Data

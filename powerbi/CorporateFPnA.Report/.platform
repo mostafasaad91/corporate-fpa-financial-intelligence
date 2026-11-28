@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CorporateFPnA"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4025f67b-78e8-5288-9069-73766d9e9ab3"
+  }
+}

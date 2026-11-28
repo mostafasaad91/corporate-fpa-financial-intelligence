@@ -1,0 +1,132 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "e4163c09931954b1a302",
+  "position": {
+    "x": 16,
+    "y": 96,
+    "z": 1000,
+    "height": 768,
+    "width": 780,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAccount"
+                    }
+                  },
+                  "Property": "statement"
+                }
+              },
+              "queryRef": "DimAccount.statement",
+              "nativeQueryRef": "statement",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAccount"
+                    }
+                  },
+                  "Property": "account_name"
+                }
+              },
+              "queryRef": "DimAccount.account_name",
+              "nativeQueryRef": "account_name",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "P&L Actual ($B)"
+                }
+              },
+              "queryRef": "_Measures.P&L Actual ($B)",
+              "nativeQueryRef": "P&L Actual ($B)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "P&L Plan ($B)"
+                }
+              },
+              "queryRef": "_Measures.P&L Plan ($B)",
+              "nativeQueryRef": "P&L Plan ($B)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "P&L Variance ($B)"
+                }
+              },
+              "queryRef": "_Measures.P&L Variance ($B)",
+              "nativeQueryRef": "P&L Variance ($B)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "P&L Variance %"
+                }
+              },
+              "queryRef": "_Measures.P&L Variance %",
+              "nativeQueryRef": "P&L Variance %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Boardroom P&L & Cash Flow Statement (Actual vs Plan)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

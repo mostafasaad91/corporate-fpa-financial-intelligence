@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "442b40c9cb3950e1809e",
+  "position": {
+    "x": 812,
+    "y": 96,
+    "z": 2000,
+    "height": 376,
+    "width": 572,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCompany"
+                    }
+                  },
+                  "Property": "ticker"
+                }
+              },
+              "queryRef": "DimCompany.ticker",
+              "nativeQueryRef": "ticker",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Revenue ($B)"
+                }
+              },
+              "queryRef": "_Measures.Total Revenue ($B)",
+              "nativeQueryRef": "Total Revenue ($B)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Plan Revenue ($B)"
+                }
+              },
+              "queryRef": "_Measures.Plan Revenue ($B)",
+              "nativeQueryRef": "Plan Revenue ($B)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Actual Revenue vs FP&A Plan by Company ($B)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

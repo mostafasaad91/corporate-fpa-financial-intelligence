@@ -1,0 +1,17 @@
+table WhatIf_MarginShift
+	lineageTag: 06a7d3c7-479b-568d-be26-6a6191a7a4be
+
+	measure 'Selected Margin Shift (bps)' = SELECTEDVALUE(WhatIf_MarginShift[MarginShiftBps], 200)
+		formatString: +#,0;- #,0;0
+		lineageTag: 01278623-ed6d-5ef6-88ef-e1b883c43ef4
+
+	column MarginShiftBps
+		dataType: int64
+		formatString: +#,0;- #,0;0
+		lineageTag: 486c43e8-3dac-5f54-8774-ef75e236c0be
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition WhatIf_MarginShift = calculated
+		mode: import
+		source = GENERATESERIES(-500, 1000, 50)

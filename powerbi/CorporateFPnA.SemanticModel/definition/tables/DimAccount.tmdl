@@ -1,0 +1,64 @@
+table DimAccount
+	lineageTag: bed27975-4d5c-5c56-a268-5cd1bbba3973
+
+	column account_key
+		dataType: int64
+		isHidden
+		lineageTag: f8a67a4f-9e1d-5500-bf16-ed18f337cb4b
+		summarizeBy: none
+		sourceColumn: account_key
+
+	column account_code
+		dataType: string
+		lineageTag: 82455ee6-5a22-5d93-9406-441ed4e1fd21
+		summarizeBy: none
+		sourceColumn: account_code
+
+	column account_name
+		dataType: string
+		lineageTag: 950a7e83-9b36-50e6-871b-39dce39b45e4
+		summarizeBy: none
+		sortByColumn: sort_order
+		sourceColumn: account_name
+
+	column statement
+		dataType: string
+		lineageTag: 397b2325-1570-5cb1-bc48-9617346ae749
+		summarizeBy: none
+		sourceColumn: statement
+
+	column category
+		dataType: string
+		lineageTag: f2944573-0c4e-5b06-9256-3038310fc221
+		summarizeBy: none
+		sourceColumn: category
+
+	column sign
+		dataType: int64
+		isHidden
+		lineageTag: 663c6fdc-1025-595e-80ac-e60e918b36b7
+		summarizeBy: none
+		sourceColumn: sign
+
+	column sort_order
+		dataType: int64
+		isHidden
+		lineageTag: 5b8d7c81-c867-5fb3-a2d4-42619ca23686
+		summarizeBy: none
+		sourceColumn: sort_order
+
+	column is_subtotal
+		dataType: boolean
+		isHidden
+		lineageTag: 10cfe4fb-823d-51b1-8497-5794330cfe5b
+		summarizeBy: none
+		sourceColumn: is_subtotal
+
+	partition DimAccount = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("localhost\SQLEXPRESS", "CorporateFPnA"),
+					Data = Source{[Schema="pbi",Item="DimAccount"]}[Data]
+				in
+					Data

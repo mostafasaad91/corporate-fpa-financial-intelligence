@@ -1,0 +1,13 @@
+company_key,ticker,company_name,sector,hq_region,fy_end_month
+1,AAPL,Apple Inc.,Big Tech & Cloud,US West,Sep
+2,MSFT,Microsoft Corp.,Big Tech & Cloud,US West,Jun
+3,GOOGL,Alphabet Inc.,Big Tech & Cloud,US West,Dec
+4,META,Meta Platforms Inc.,Big Tech & Cloud,US West,Dec
+5,NVDA,NVIDIA Corp.,AI & Semiconductors,US West,Jan
+6,AMD,Advanced Micro Devices,AI & Semiconductors,US West,Dec
+7,INTC,Intel Corp.,AI & Semiconductors,US West,Dec
+8,AMZN,Amazon.com Inc.,Global Retail,US West,Dec
+9,WMT,Walmart Inc.,Global Retail,US Central,Jan
+10,COST,Costco Wholesale,Global Retail,US West,Aug
+11,V,Visa Inc.,Consumer & Payments,US West,Sep
+12,KO,The Coca-Cola Co.,Consumer & Payments,US East,Dec

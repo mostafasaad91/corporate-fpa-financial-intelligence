@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "706f68b835f051cfbca9",
+  "position": {
+    "x": 708,
+    "y": 94,
+    "z": 1200,
+    "height": 108,
+    "width": 330,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Asset Turnover"
+                }
+              },
+              "queryRef": "_Measures.Asset Turnover",
+              "nativeQueryRef": "Asset Turnover"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

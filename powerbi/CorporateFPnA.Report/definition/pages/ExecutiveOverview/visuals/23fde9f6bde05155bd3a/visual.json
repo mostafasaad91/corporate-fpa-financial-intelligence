@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "23fde9f6bde05155bd3a",
+  "position": {
+    "x": 1120,
+    "y": 94,
+    "z": 1400,
+    "height": 112,
+    "width": 264,
+    "tabOrder": 1400
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Free Cash Flow ($B)"
+                }
+              },
+              "queryRef": "_Measures.Free Cash Flow ($B)",
+              "nativeQueryRef": "Free Cash Flow ($B)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

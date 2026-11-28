@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "b84e1085a51357dfa81d",
+  "position": {
+    "x": 752,
+    "y": 224,
+    "z": 2100,
+    "height": 365,
+    "width": 632,
+    "tabOrder": 2100
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCompany"
+                    }
+                  },
+                  "Property": "ticker"
+                }
+              },
+              "queryRef": "DimCompany.ticker",
+              "nativeQueryRef": "ticker",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Operating Income ($B)"
+                }
+              },
+              "queryRef": "_Measures.Operating Income ($B)",
+              "nativeQueryRef": "Operating Income ($B)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Simulated EBIT ($B)"
+                }
+              },
+              "queryRef": "_Measures.Simulated EBIT ($B)",
+              "nativeQueryRef": "Simulated EBIT ($B)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Actual EBIT vs Simulated What-If EBIT by Company ($B)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

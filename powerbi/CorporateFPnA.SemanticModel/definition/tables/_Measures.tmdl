@@ -1,0 +1,149 @@
+table _Measures
+	lineageTag: eab83965-6f21-5761-a853-2ff4fea84087
+
+	measure 'Total Revenue ($M)' = SUM(FactFinancials[revenue])
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: d6440e25-f139-51fb-9b00-61b467885994
+
+	measure 'Total Revenue ($B)' = DIVIDE(SUM(FactFinancials[revenue]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 4d474486-6401-52ad-bc17-d937919ab877
+
+	measure 'Revenue LY ($B)' = CALCULATE([Total Revenue ($B)], SAMEPERIODLASTYEAR(DimDate[date]))
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 749c55fc-0edb-539a-9b8b-14e3b4984836
+
+	measure 'Revenue YoY %' = DIVIDE([Total Revenue ($B)] - [Revenue LY ($B)], [Revenue LY ($B)])
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: fc455857-1038-5564-8c11-fdbf80e7beef
+
+	measure 'Plan Revenue ($B)' = DIVIDE(SUM(FactFinancials[plan_revenue]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 77723d6b-f00b-595b-8d96-0d92fdcad7d0
+
+	measure 'Revenue vs Plan ($B)' = [Total Revenue ($B)] - [Plan Revenue ($B)]
+		formatString: +\$#,0.0;-\$#,0.0;\$0.0
+		lineageTag: a4b564e8-7144-5090-ba4a-22927ed687bd
+
+	measure 'Revenue vs Plan %' = DIVIDE([Total Revenue ($B)] - [Plan Revenue ($B)], [Plan Revenue ($B)])
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: a184a3e5-bee6-5bfa-a945-f78532e9a52d
+
+	measure 'Gross Profit ($B)' = DIVIDE(SUM(FactFinancials[gross_profit]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 7901eb46-30cd-5855-ab63-0e7a5a64da0a
+
+	measure 'Gross Margin %' = DIVIDE(SUM(FactFinancials[gross_profit]), SUM(FactFinancials[revenue]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 6531bbe1-7942-5768-8b89-ec3192bca12f
+
+	measure 'Operating Income ($B)' = DIVIDE(SUM(FactFinancials[operating_income]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 7e59903d-6761-50a4-8faf-493cb165f8ce
+
+	measure 'Operating Margin %' = DIVIDE(SUM(FactFinancials[operating_income]), SUM(FactFinancials[revenue]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: b8832b87-97e1-5e82-85f7-df0927e971af
+
+	measure 'Net Income ($B)' = DIVIDE(SUM(FactFinancials[net_income]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 8cf9ca3a-b535-509b-81c7-65a7e218563c
+
+	measure 'Net Income LY ($B)' = CALCULATE([Net Income ($B)], SAMEPERIODLASTYEAR(DimDate[date]))
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: ab3569dd-db2b-501b-82b9-d732128901fe
+
+	measure 'Net Income YoY %' = DIVIDE([Net Income ($B)] - [Net Income LY ($B)], ABS([Net Income LY ($B)]))
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: ce5c3257-adf1-55bb-9d5c-c35b7b13cd54
+
+	measure 'Net Margin %' = DIVIDE(SUM(FactFinancials[net_income]), SUM(FactFinancials[revenue]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 02c40c5e-7fd0-51af-b849-dc266d278fc9
+
+	measure 'R&D Expense ($B)' = DIVIDE(SUM(FactFinancials[rd_expense]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 0f7505ad-d811-595b-b0b8-52a4069b239a
+
+	measure 'R&D % of Revenue' = DIVIDE(SUM(FactFinancials[rd_expense]), SUM(FactFinancials[revenue]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: efd0950c-ea73-51ee-b641-a362078e4cde
+
+	measure 'Operating Cash Flow ($B)' = DIVIDE(SUM(FactFinancials[operating_cash_flow]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 437870f0-342d-5868-aa2a-ac6ab2aad386
+
+	measure 'CapEx ($B)' = DIVIDE(SUM(FactFinancials[capex]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 43bc2e19-c66c-5e5b-b8d4-2bf2653cfb06
+
+	measure 'CapEx % of Revenue' = DIVIDE(SUM(FactFinancials[capex]), SUM(FactFinancials[revenue]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 9dfc582f-a979-5af4-8228-35fe228c4d97
+
+	measure 'Free Cash Flow ($B)' = DIVIDE(SUM(FactFinancials[free_cash_flow]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 51d6e733-8cab-526a-ae5b-983180dc3b0c
+
+	measure 'FCF Margin %' = DIVIDE(SUM(FactFinancials[free_cash_flow]), SUM(FactFinancials[revenue]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: ab761609-a7c0-50b0-b89e-fc3cec1367fe
+
+	measure 'Cash Conversion %' = DIVIDE(SUM(FactFinancials[free_cash_flow]), SUM(FactFinancials[net_income]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 87c614e6-a4dd-5dbc-a551-69eec3848fbb
+
+	measure 'ROE %' = DIVIDE(SUM(FactFinancials[net_income]), SUM(FactFinancials[stockholders_equity]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 8918e30f-049a-5a3c-b07c-c305a68725b1
+
+	measure 'ROA %' = DIVIDE(SUM(FactFinancials[net_income]), SUM(FactFinancials[total_assets]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 55c48ce2-061d-5812-aafe-7bbb4bcf75da
+
+	measure 'Asset Turnover' = DIVIDE(SUM(FactFinancials[revenue]), SUM(FactFinancials[total_assets]))
+		formatString: 0.00x
+		lineageTag: 5eb24a13-0d2c-534b-904a-3a17f4db505f
+
+	measure 'Equity Multiplier' = DIVIDE(SUM(FactFinancials[total_assets]), SUM(FactFinancials[stockholders_equity]))
+		formatString: 0.00x
+		lineageTag: 0ae6ab18-7749-5d52-b939-85306ae326cb
+
+	measure 'P&L Actual ($B)' = DIVIDE(SUM(FactPnLStatement[actual_usd_m]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 774cb82d-edc5-5cd8-9e7f-ebec95058660
+
+	measure 'P&L Plan ($B)' = DIVIDE(SUM(FactPnLStatement[plan_usd_m]), 1000)
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: 8c7f2df3-8585-514c-8b2b-9666ad1bac22
+
+	measure 'P&L Variance ($B)' = DIVIDE(SUM(FactPnLStatement[variance_usd_m]), 1000)
+		formatString: +\$#,0.0;-\$#,0.0;\$0.0
+		lineageTag: dada8c6a-b6a4-5118-a165-9053b65ae3f6
+
+	measure 'P&L Variance %' = DIVIDE(SUM(FactPnLStatement[variance_usd_m]), ABS(SUM(FactPnLStatement[plan_usd_m])))
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: ea225a36-8195-5fbd-b6d9-a6ad879a30af
+
+	measure 'Bridge Impact ($B)' = DIVIDE(SUM(FactVarianceBridge[amount_usd_m]), 1000)
+		formatString: +\$#,0.0;-\$#,0.0;\$0.0
+		lineageTag: 66469c03-0ea5-58bf-807d-e11b247711ba
+
+	measure 'Simulated EBIT ($B)' = [Operating Income ($B)] + ([Total Revenue ($B)] * DIVIDE([Selected Margin Shift (bps)], 10000))
+		formatString: \$#,0.0;(\$#,0.0);\$0.0
+		lineageTag: d161d4ec-2b04-5d06-bfd4-4f9ac3d27ccf
+
+	measure 'Simulated EBIT Uplift ($B)' = [Total Revenue ($B)] * DIVIDE([Selected Margin Shift (bps)], 10000)
+		formatString: +\$#,0.0;-\$#,0.0;\$0.0
+		lineageTag: 37fcf672-548c-5819-b100-b3fa5151985a
+
+	column _Dummy
+		dataType: int64
+		isHidden
+		lineageTag: f8d6fb90-ad71-541f-a792-156f0b88405c
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW("Value", 1)

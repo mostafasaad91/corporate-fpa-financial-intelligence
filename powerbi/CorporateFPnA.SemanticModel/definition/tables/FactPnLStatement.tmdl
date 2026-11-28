@@ -1,0 +1,70 @@
+table FactPnLStatement
+	lineageTag: b86beb0f-096c-512a-b971-5eb07f0587e2
+
+	column company_key
+		dataType: int64
+		isHidden
+		lineageTag: 44246b3a-acd4-554a-a9e3-775b4a4f7b5d
+		summarizeBy: none
+		sourceColumn: company_key
+
+	column date_key
+		dataType: int64
+		isHidden
+		lineageTag: a6f0eab4-f2c6-56cb-99b1-d0bb7cc5ca8c
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column fiscal_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 548b9ac6-5ccb-575a-9b2a-0293afc7c796
+		summarizeBy: none
+		sourceColumn: fiscal_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 4aceba4c-bb68-5c27-91c3-2b1555a771da
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+	column account_key
+		dataType: int64
+		isHidden
+		lineageTag: d1ef188a-d757-5271-9682-568a729170a5
+		summarizeBy: none
+		sourceColumn: account_key
+
+	column actual_usd_m
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: f28feae2-62a2-5770-9acf-c2c43d64ea4f
+		summarizeBy: sum
+		sourceColumn: actual_usd_m
+
+	column plan_usd_m
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: ed1adb88-f3a4-592c-aa13-ec665fa1324f
+		summarizeBy: sum
+		sourceColumn: plan_usd_m
+
+	column variance_usd_m
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 26127949-aaa6-5630-a6f2-dc89c785a03e
+		summarizeBy: sum
+		sourceColumn: variance_usd_m
+
+	partition FactPnLStatement = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("localhost\SQLEXPRESS", "CorporateFPnA"),
+					Data = Source{[Schema="pbi",Item="FactPnLStatement"]}[Data]
+				in
+					Data

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "475ee1fc45105d47a6dd",
+  "position": {
+    "x": 16,
+    "y": 94,
+    "z": 1000,
+    "height": 112,
+    "width": 264,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Revenue ($B)"
+                }
+              },
+              "queryRef": "_Measures.Total Revenue ($B)",
+              "nativeQueryRef": "Total Revenue ($B)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

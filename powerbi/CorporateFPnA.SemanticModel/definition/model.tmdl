@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DimCompany", "DimDate", "DimAccount", "FactFinancials", "FactPnLStatement", "FactVarianceBridge", "FactDuPontAnalysis"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table DimCompany
+ref table DimDate
+ref table DimAccount
+ref table FactFinancials
+ref table FactPnLStatement
+ref table FactVarianceBridge
+ref table FactDuPontAnalysis
+ref table WhatIf_MarginShift
+ref table _Measures

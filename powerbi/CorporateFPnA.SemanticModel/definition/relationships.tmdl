@@ -1,0 +1,35 @@
+relationship FactFinancials_DimCompany
+	fromColumn: FactFinancials.company_key
+	toColumn: DimCompany.company_key
+
+relationship FactFinancials_DimDate
+	fromColumn: FactFinancials.fiscal_date
+	toColumn: DimDate.date
+
+relationship FactPnLStatement_DimCompany
+	fromColumn: FactPnLStatement.company_key
+	toColumn: DimCompany.company_key
+
+relationship FactPnLStatement_DimDate
+	fromColumn: FactPnLStatement.fiscal_date
+	toColumn: DimDate.date
+
+relationship FactPnLStatement_DimAccount
+	fromColumn: FactPnLStatement.account_key
+	toColumn: DimAccount.account_key
+
+relationship FactVarianceBridge_DimCompany
+	fromColumn: FactVarianceBridge.company_key
+	toColumn: DimCompany.company_key
+
+relationship FactVarianceBridge_DimDate
+	fromColumn: FactVarianceBridge.fiscal_date
+	toColumn: DimDate.date
+
+relationship FactDuPontAnalysis_DimCompany
+	fromColumn: FactDuPontAnalysis.company_key
+	toColumn: DimCompany.company_key
+
+relationship FactDuPontAnalysis_DimDate
+	fromColumn: FactDuPontAnalysis.fiscal_date
+	toColumn: DimDate.date

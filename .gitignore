@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+outputs/*.db
+powerbi/*.SemanticModel/.pbi/cache.abf
+powerbi/*.SemanticModel/.pbi/localSettings.json
+powerbi/*.Report/.pbi/localSettings.json
+.DS_Store
+Thumbs.db

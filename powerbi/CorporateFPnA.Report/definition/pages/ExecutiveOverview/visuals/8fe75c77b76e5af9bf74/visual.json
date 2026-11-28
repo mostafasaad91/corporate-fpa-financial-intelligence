@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "8fe75c77b76e5af9bf74",
+  "position": {
+    "x": 16,
+    "y": 222,
+    "z": 2000,
+    "height": 355,
+    "width": 860,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimDate"
+                    }
+                  },
+                  "Property": "fiscal_year"
+                }
+              },
+              "queryRef": "DimDate.fiscal_year",
+              "nativeQueryRef": "fiscal_year",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Revenue ($B)"
+                }
+              },
+              "queryRef": "_Measures.Total Revenue ($B)",
+              "nativeQueryRef": "Total Revenue ($B)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Revenue LY ($B)"
+                }
+              },
+              "queryRef": "_Measures.Revenue LY ($B)",
+              "nativeQueryRef": "Revenue LY ($B)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Plan Revenue ($B)"
+                }
+              },
+              "queryRef": "_Measures.Plan Revenue ($B)",
+              "nativeQueryRef": "Plan Revenue ($B)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'10-Year Revenue Trajectory vs Prior Year & FP&A Plan ($B)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

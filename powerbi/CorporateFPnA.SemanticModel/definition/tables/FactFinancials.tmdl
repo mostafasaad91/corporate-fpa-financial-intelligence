@@ -1,0 +1,212 @@
+table FactFinancials
+	lineageTag: 74eb7caf-49ed-5d32-8f0d-08e310a00e69
+
+	column company_key
+		dataType: int64
+		isHidden
+		lineageTag: 333bb909-ed7e-5abd-9b65-dd5a6fabe3fa
+		summarizeBy: none
+		sourceColumn: company_key
+
+	column date_key
+		dataType: int64
+		isHidden
+		lineageTag: d8575c22-838f-57da-bdb3-82a355658316
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column fiscal_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: e45aed1d-a45b-5183-8283-8948ff3a2cb2
+		summarizeBy: none
+		sourceColumn: fiscal_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 269f8360-971a-5293-9811-7804409b367b
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+	column end_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 5088edcf-1924-51c7-930a-3fe0d4473aba
+		summarizeBy: none
+		sourceColumn: end_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column revenue
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: ccd656fa-2a1e-5b82-b12c-f3873bd9187c
+		summarizeBy: sum
+		sourceColumn: revenue
+
+	column cost_of_revenue
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 81737d83-34f8-5229-bd9c-df0f6b63444d
+		summarizeBy: sum
+		sourceColumn: cost_of_revenue
+
+	column gross_profit
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 6875d86e-a3fd-5c58-9dd6-8fa647f5c6ea
+		summarizeBy: sum
+		sourceColumn: gross_profit
+
+	column rd_expense
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 5ab0f99c-bdc4-5ac1-aed4-9a0a4aa489e8
+		summarizeBy: sum
+		sourceColumn: rd_expense
+
+	column sga_expense
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 3a11c480-ea1f-5f41-b65f-68e97647fce1
+		summarizeBy: sum
+		sourceColumn: sga_expense
+
+	column other_opex
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: faaf3427-a187-5cdb-b605-902ca8124dc9
+		summarizeBy: sum
+		sourceColumn: other_opex
+
+	column total_opex
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 267750dd-e763-5d13-9422-a77ca611fb40
+		summarizeBy: sum
+		sourceColumn: total_opex
+
+	column operating_income
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: adb315a2-bbc8-5f3e-b752-fa97686971ab
+		summarizeBy: sum
+		sourceColumn: operating_income
+
+	column income_tax
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: c76ea74c-11a2-5dd1-a7cd-f960bbf20994
+		summarizeBy: sum
+		sourceColumn: income_tax
+
+	column non_op_other
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 6e80af37-ef0e-50e2-9e65-f480fd4d2d84
+		summarizeBy: sum
+		sourceColumn: non_op_other
+
+	column net_income
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: d4fbe94a-7a32-5d65-ba20-1b69bc978c4f
+		summarizeBy: sum
+		sourceColumn: net_income
+
+	column operating_cash_flow
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 4564e09b-60e1-51fe-a6a1-57116479b237
+		summarizeBy: sum
+		sourceColumn: operating_cash_flow
+
+	column capex
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: e7ad358b-ac46-509b-be2c-c79e44c50145
+		summarizeBy: sum
+		sourceColumn: capex
+
+	column free_cash_flow
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: e888b367-f8d3-57cb-b485-0255a87c2d71
+		summarizeBy: sum
+		sourceColumn: free_cash_flow
+
+	column cash_and_equivalents
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 74904da6-e667-52b1-ac68-4850c37d318c
+		summarizeBy: sum
+		sourceColumn: cash_and_equivalents
+
+	column total_assets
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: c8203808-9e34-5287-9bd9-0ba149d2b963
+		summarizeBy: sum
+		sourceColumn: total_assets
+
+	column total_liabilities
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 7dc93f92-77a8-5fa3-ade2-840fb6349fcd
+		summarizeBy: sum
+		sourceColumn: total_liabilities
+
+	column stockholders_equity
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 37783572-f334-54ae-a816-3b0dbf5b8f44
+		summarizeBy: sum
+		sourceColumn: stockholders_equity
+
+	column long_term_debt
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 1edefbdf-f230-55c0-88e8-eb8566b91681
+		summarizeBy: sum
+		sourceColumn: long_term_debt
+
+	column plan_revenue
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 38d43061-9e16-5c68-b568-e9b23f2fd55b
+		summarizeBy: sum
+		sourceColumn: plan_revenue
+
+	column plan_operating_income
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: f38c420d-2acd-5786-9c37-f1d8e9401887
+		summarizeBy: sum
+		sourceColumn: plan_operating_income
+
+	column plan_net_income
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 61a8d4c8-8a1b-55fb-86e7-f03035d23fb5
+		summarizeBy: sum
+		sourceColumn: plan_net_income
+
+	column plan_fcf
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 20e8957e-52c2-54ea-8afd-2ea1e843ccc9
+		summarizeBy: sum
+		sourceColumn: plan_fcf
+
+	partition FactFinancials = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("localhost\SQLEXPRESS", "CorporateFPnA"),
+					Data = Source{[Schema="pbi",Item="FactFinancials"]}[Data]
+				in
+					Data

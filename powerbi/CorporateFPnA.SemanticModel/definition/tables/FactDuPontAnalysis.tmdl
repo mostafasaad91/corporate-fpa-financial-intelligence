@@ -1,0 +1,140 @@
+table FactDuPontAnalysis
+	lineageTag: b6a881d6-5487-5000-9a03-e2f33db5e583
+
+	column company_key
+		dataType: int64
+		isHidden
+		lineageTag: 90ced5f9-187a-5867-98ec-07f6286bf80e
+		summarizeBy: none
+		sourceColumn: company_key
+
+	column date_key
+		dataType: int64
+		isHidden
+		lineageTag: 1fc360b6-345f-56ea-aafb-0fa1fa326ec4
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column fiscal_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 895b3394-fa51-5d0c-bc17-a3754ab76bb0
+		summarizeBy: none
+		sourceColumn: fiscal_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 56d83da9-56f1-50eb-b356-8c7d49b39c5a
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+	column gross_margin_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 913afb65-28c9-5898-9477-24f8e1ecba4a
+		summarizeBy: average
+		sourceColumn: gross_margin_pct
+
+	column operating_margin_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: d92f8c20-8632-5133-8223-d3f1430ff8c4
+		summarizeBy: average
+		sourceColumn: operating_margin_pct
+
+	column net_margin_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: dbcae6c3-9388-5c53-a502-bb9821dbd453
+		summarizeBy: average
+		sourceColumn: net_margin_pct
+
+	column fcf_margin_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 8b4120bd-22b2-5749-8d1c-ac7e4405b382
+		summarizeBy: average
+		sourceColumn: fcf_margin_pct
+
+	column rd_pct_rev
+		dataType: double
+		formatString: 0.00
+		lineageTag: eb979b7b-3098-529a-875a-75b2226df787
+		summarizeBy: average
+		sourceColumn: rd_pct_rev
+
+	column capex_pct_rev
+		dataType: double
+		formatString: 0.00
+		lineageTag: 5ae0b14d-fe56-5dc2-a693-74525d82e7fd
+		summarizeBy: average
+		sourceColumn: capex_pct_rev
+
+	column cash_conversion_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: c036aca6-f3de-5b88-b6d5-60bb4af62bc0
+		summarizeBy: average
+		sourceColumn: cash_conversion_pct
+
+	column yoy_rev_growth_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: ed4071c3-1443-5fcd-b5d3-36fe0ca804cd
+		summarizeBy: average
+		sourceColumn: yoy_rev_growth_pct
+
+	column rule_of_40
+		dataType: double
+		formatString: 0.00
+		lineageTag: a713bcf7-8d33-59cd-b5fb-eae05fd9b65b
+		summarizeBy: average
+		sourceColumn: rule_of_40
+
+	column asset_turnover
+		dataType: double
+		formatString: 0.00
+		lineageTag: ec6d9afa-5230-5ea6-b1f3-cd6b09f1de00
+		summarizeBy: average
+		sourceColumn: asset_turnover
+
+	column equity_multiplier
+		dataType: double
+		formatString: 0.00
+		lineageTag: 3997a8f0-804b-5646-9e33-d56e9ee270f6
+		summarizeBy: average
+		sourceColumn: equity_multiplier
+
+	column roa_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 99bef068-7338-5833-a53e-42fa388930a7
+		summarizeBy: average
+		sourceColumn: roa_pct
+
+	column roe_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: d5ed4486-f2e2-5efb-a763-412adf122780
+		summarizeBy: average
+		sourceColumn: roe_pct
+
+	column debt_to_equity
+		dataType: double
+		formatString: 0.00
+		lineageTag: 9eb4c9b0-7aa1-5a86-855b-c67082586dff
+		summarizeBy: average
+		sourceColumn: debt_to_equity
+
+	partition FactDuPontAnalysis = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("localhost\SQLEXPRESS", "CorporateFPnA"),
+					Data = Source{[Schema="pbi",Item="FactDuPontAnalysis"]}[Data]
+				in
+					Data

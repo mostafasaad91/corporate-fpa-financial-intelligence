@@ -1,0 +1,14 @@
+account_key,account_code,account_name,statement,category,sign,sort_order,is_subtotal
+1,REV,Total Revenue,Income Statement,Top Line,1,1,1
+2,COGS,Cost of Revenue,Income Statement,Direct Costs,-1,2,0
+3,GP,Gross Profit,Income Statement,Profitability,1,3,1
+4,RD,R&D Expense,Income Statement,Operating Exp,-1,4,0
+5,SGA,SG&A Expense,Income Statement,Operating Exp,-1,5,0
+6,OEX,Other Operating Exp,Income Statement,Operating Exp,-1,6,0
+7,EBIT,Operating Income (EBIT),Income Statement,Profitability,1,7,1
+8,TAX,Income Tax Expense,Income Statement,Tax & Non-Op,-1,8,0
+9,NONOP,Non-Op & Interest Net,Income Statement,Tax & Non-Op,1,9,0
+10,NI,Net Income,Income Statement,Bottom Line,1,10,1
+11,OCF,Operating Cash Flow,Cash Flow,Cash Flow,1,11,0
+12,CAPEX,Capital Expenditures,Cash Flow,Cash Flow,-1,12,0
+13,FCF,Free Cash Flow (FCF),Cash Flow,Cash Flow,1,13,1

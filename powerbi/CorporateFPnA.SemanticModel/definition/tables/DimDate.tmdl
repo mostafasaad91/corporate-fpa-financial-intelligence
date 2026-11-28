@@ -1,0 +1,76 @@
+table DimDate
+	lineageTag: 9e731b8e-e6ce-5e66-a060-06256645cb22
+	dataCategory: Time
+
+	column date_key
+		dataType: int64
+		isHidden
+		lineageTag: 7245c13b-afcd-5344-b459-76793bf7b9fb
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column date
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: a239e798-ab4d-5e95-8180-f8025d015daa
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 91774222-4770-5108-8899-7549dbebf5ec
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+	column quarter_num
+		dataType: int64
+		isHidden
+		lineageTag: 9daec218-b8e4-5908-ba7b-b0f7724de922
+		summarizeBy: none
+		sourceColumn: quarter_num
+
+	column quarter_label
+		dataType: string
+		lineageTag: 6ca3eb59-5b71-5363-b6ce-c28bb0debdae
+		summarizeBy: none
+		sourceColumn: quarter_label
+
+	column year_quarter
+		dataType: string
+		lineageTag: 2d6abf92-06e4-5f8f-8682-f2eb14b9f72c
+		summarizeBy: none
+		sourceColumn: year_quarter
+
+	column month_num
+		dataType: int64
+		isHidden
+		lineageTag: db28b8ea-3937-50ad-9164-b831133a4ec5
+		summarizeBy: none
+		sourceColumn: month_num
+
+	column month_name
+		dataType: string
+		lineageTag: 8f201fe2-2a18-5986-b306-7f6e59bc2247
+		summarizeBy: none
+		sortByColumn: month_num
+		sourceColumn: month_name
+
+	column is_year_end
+		dataType: boolean
+		isHidden
+		lineageTag: d1fc908a-0f74-5ee8-91b2-abf6a0a0c700
+		summarizeBy: none
+		sourceColumn: is_year_end
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("localhost\SQLEXPRESS", "CorporateFPnA"),
+					Data = Source{[Schema="pbi",Item="DimDate"]}[Data]
+				in
+					Data

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "685a8662b70256c19570",
+  "position": {
+    "x": 16,
+    "y": 224,
+    "z": 2000,
+    "height": 365,
+    "width": 720,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactVarianceBridge"
+                    }
+                  },
+                  "Property": "bridge_step"
+                }
+              },
+              "queryRef": "FactVarianceBridge.bridge_step",
+              "nativeQueryRef": "bridge_step",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Bridge Impact ($B)"
+                }
+              },
+              "queryRef": "_Measures.Bridge Impact ($B)",
+              "nativeQueryRef": "Bridge Impact ($B)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'YoY Net Income Variance Bridge Components ($B)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+table DimCompany
+	lineageTag: 45530adf-b844-5c40-8fab-b8f52c991a50
+
+	column company_key
+		dataType: int64
+		isHidden
+		lineageTag: 33a6ea4c-2473-5499-84dc-2ca13cffaf1b
+		summarizeBy: none
+		sourceColumn: company_key
+
+	column ticker
+		dataType: string
+		lineageTag: 75998504-eec8-51bc-884c-d0b23d9b0e80
+		summarizeBy: none
+		sourceColumn: ticker
+
+	column company_name
+		dataType: string
+		lineageTag: 0abe4e3a-6cb8-517c-9908-262b6d73ce0f
+		summarizeBy: none
+		sourceColumn: company_name
+
+	column sector
+		dataType: string
+		lineageTag: 2fcc2ee8-db06-511d-8a33-5203f21659ff
+		summarizeBy: none
+		sourceColumn: sector
+
+	column hq_region
+		dataType: string
+		lineageTag: 2845ca1e-bd79-5dca-9ab7-34fbf61e3d48
+		summarizeBy: none
+		sourceColumn: hq_region
+
+	column fy_end_month
+		dataType: string
+		lineageTag: 127a4b49-ca41-553a-aee3-ef9e540125da
+		summarizeBy: none
+		sourceColumn: fy_end_month
+
+	partition DimCompany = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("localhost\SQLEXPRESS", "CorporateFPnA"),
+					Data = Source{[Schema="pbi",Item="DimCompany"]}[Data]
+				in
+					Data

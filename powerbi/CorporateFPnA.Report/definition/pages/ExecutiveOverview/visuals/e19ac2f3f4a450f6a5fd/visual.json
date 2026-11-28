@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "e19ac2f3f4a450f6a5fd",
+  "position": {
+    "x": 568,
+    "y": 94,
+    "z": 1200,
+    "height": 112,
+    "width": 264,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Operating Income ($B)"
+                }
+              },
+              "queryRef": "_Measures.Operating Income ($B)",
+              "nativeQueryRef": "Operating Income ($B)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

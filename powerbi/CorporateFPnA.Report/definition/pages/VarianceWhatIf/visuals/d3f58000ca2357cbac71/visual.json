@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "d3f58000ca2357cbac71",
+  "position": {
+    "x": 1068,
+    "y": 94,
+    "z": 1300,
+    "height": 114,
+    "width": 316,
+    "tabOrder": 1300
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Simulated EBIT Uplift ($B)"
+                }
+              },
+              "queryRef": "_Measures.Simulated EBIT Uplift ($B)",
+              "nativeQueryRef": "Simulated EBIT Uplift ($B)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
