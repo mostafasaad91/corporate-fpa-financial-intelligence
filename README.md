@@ -6,13 +6,14 @@
 
 **End-to-End Enterprise BI & Financial Planning Architecture: Official U.S. SEC EDGAR XBRL (`21,451+` Audited 10-K/10-Q GAAP Observations across `12` Global Giants, `FY2015–FY2024`) → SQL Server Star Schema (`CorporateFPnA`, `7` Tables + `2` T-SQL Window Views) → Source-Controlled 6-Page Power BI Project (`PBIP` + `PBIR` + `TMDL`, `34` DAX Measures, What-If Margin Simulator & Custom AMOLED Finance Theme) + `6` Executive AMOLED Visuals**
 
+[![Live Power BI](https://img.shields.io/badge/Live_Power_BI-6_Interactive_Pages-F2C811?style=flat&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiMjFjMTllYzQtZDcyYi00MGJlLTlmZGYtMTg4NmY5YzdlNDBjIiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9)
 [![pytest Suite](https://img.shields.io/badge/pytest_Accounting_QA-4%2F4_Passing-10B981?style=flat&logo=pytest&logoColor=white)](tests/test_fpa_pipeline.py)
-[![Power BI PBIP](https://img.shields.io/badge/Power_BI_PBIP-6_Pages_%7C_34_DAX_%7C_TMDL-F2C811?style=flat&logo=powerbi&logoColor=black)](powerbi/CorporateFPnA.pbip)
+[![Power BI PBIP](https://img.shields.io/badge/Power_BI_PBIP-6_Pages_%7C_34_DAX_%7C_TMDL-00E5FF?style=flat&logo=powerbi&logoColor=white)](powerbi/CorporateFPnA.pbip)
 [![SQL Server](https://img.shields.io/badge/SQL_Server-Star_Schema_%7C_T--SQL_Views-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)](sql/02_fpa_analytical_views.sql)
-[![SEC EDGAR](https://img.shields.io/badge/Official_SEC_EDGAR-12_Giants_%7C_$3.01T_Rev-00E5FF?style=flat)](outputs/metrics.json)
+[![SEC EDGAR](https://img.shields.io/badge/Official_SEC_EDGAR-12_Giants_%7C_$3.01T_Rev-8B5CF6?style=flat)](outputs/metrics.json)
 [![Story EN/AR](https://img.shields.io/badge/Project_Story-Bilingual_EN_%2F_AR-A78BFA?style=flat)](docs/PROJECT_STORY.md)
 
-**[📊 Power BI Project (`CorporateFPnA.pbip`)](powerbi/CorporateFPnA.pbip)** · **[📘 Power BI Setup & Publish Guide](powerbi/powerbi_guide.md)** · **[📖 Bilingual Executive Case Study (EN / AR)](docs/PROJECT_STORY.md)**
+**[▶ Launch Live 6-Page Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjFjMTllYzQtZDcyYi00MGJlLTlmZGYtMTg4NmY5YzdlNDBjIiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9)** · **[📊 Power BI Project (`CorporateFPnA.pbip`)](powerbi/CorporateFPnA.pbip)** · **[📘 Setup Guide](powerbi/powerbi_guide.md)** · **[📖 Bilingual Story (EN / AR)](docs/PROJECT_STORY.md)**
 
 </div>
 

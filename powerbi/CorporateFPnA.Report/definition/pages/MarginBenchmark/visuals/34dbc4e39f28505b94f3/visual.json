@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "34dbc4e39f28505b94f3",
   "position": {
     "x": 712,
@@ -46,7 +46,8 @@
                 }
               },
               "queryRef": "_Measures.Total Revenue ($B)",
-              "nativeQueryRef": "Total Revenue ($B)"
+              "nativeQueryRef": "Total Revenue ($B)",
+              "active": true
             }
           ]
         },
@@ -70,7 +71,6 @@
         }
       }
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -92,6 +92,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

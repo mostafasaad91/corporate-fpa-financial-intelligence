@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ef9c2e44cb445c4d975b",
   "position": {
     "x": 16,
@@ -46,7 +46,8 @@
                 }
               },
               "queryRef": "_Measures.Asset Turnover",
-              "nativeQueryRef": "Asset Turnover"
+              "nativeQueryRef": "Asset Turnover",
+              "active": true
             }
           ]
         },
@@ -70,7 +71,6 @@
         }
       }
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -92,6 +92,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

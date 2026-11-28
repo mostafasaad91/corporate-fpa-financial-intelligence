@@ -210,3 +210,4 @@ table FactFinancials
 					Data = Source{[Schema="pbi",Item="FactFinancials"]}[Data]
 				in
 					Data
+

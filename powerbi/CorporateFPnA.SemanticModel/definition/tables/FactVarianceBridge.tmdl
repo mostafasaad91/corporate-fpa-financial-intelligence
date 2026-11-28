@@ -43,8 +43,8 @@ table FactVarianceBridge
 		dataType: string
 		lineageTag: 28d951ed-e62f-56ee-80d5-4e104a829e70
 		summarizeBy: none
-		sortByColumn: step_order
 		sourceColumn: bridge_step
+		sortByColumn: step_order
 
 	column amount_usd_m
 		dataType: double
@@ -61,3 +61,4 @@ table FactVarianceBridge
 					Data = Source{[Schema="pbi",Item="FactVarianceBridge"]}[Data]
 				in
 					Data
+

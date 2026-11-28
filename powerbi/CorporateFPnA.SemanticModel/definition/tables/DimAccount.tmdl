@@ -18,8 +18,8 @@ table DimAccount
 		dataType: string
 		lineageTag: 950a7e83-9b36-50e6-871b-39dce39b45e4
 		summarizeBy: none
-		sortByColumn: sort_order
 		sourceColumn: account_name
+		sortByColumn: sort_order
 
 	column statement
 		dataType: string
@@ -62,3 +62,4 @@ table DimAccount
 					Data = Source{[Schema="pbi",Item="DimAccount"]}[Data]
 				in
 					Data
+

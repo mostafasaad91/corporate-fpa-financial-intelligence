@@ -33,3 +33,4 @@ relationship FactDuPontAnalysis_DimCompany
 relationship FactDuPontAnalysis_DimDate
 	fromColumn: FactDuPontAnalysis.fiscal_date
 	toColumn: DimDate.date
+

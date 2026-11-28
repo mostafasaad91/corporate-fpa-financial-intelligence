@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "2cdeeee69a2b5e888702",
   "position": {
     "x": 16,
@@ -72,7 +72,8 @@
                 }
               },
               "queryRef": "_Measures.Total Revenue ($B)",
-              "nativeQueryRef": "Total Revenue ($B)"
+              "nativeQueryRef": "Total Revenue ($B)",
+              "active": false
             },
             {
               "field": {
@@ -86,7 +87,8 @@
                 }
               },
               "queryRef": "_Measures.Revenue YoY %",
-              "nativeQueryRef": "Revenue YoY %"
+              "nativeQueryRef": "Revenue YoY %",
+              "active": false
             },
             {
               "field": {
@@ -100,7 +102,8 @@
                 }
               },
               "queryRef": "_Measures.Gross Margin %",
-              "nativeQueryRef": "Gross Margin %"
+              "nativeQueryRef": "Gross Margin %",
+              "active": false
             },
             {
               "field": {
@@ -114,7 +117,8 @@
                 }
               },
               "queryRef": "_Measures.Operating Margin %",
-              "nativeQueryRef": "Operating Margin %"
+              "nativeQueryRef": "Operating Margin %",
+              "active": false
             },
             {
               "field": {
@@ -128,7 +132,8 @@
                 }
               },
               "queryRef": "_Measures.Net Income ($B)",
-              "nativeQueryRef": "Net Income ($B)"
+              "nativeQueryRef": "Net Income ($B)",
+              "active": false
             },
             {
               "field": {
@@ -142,13 +147,13 @@
                 }
               },
               "queryRef": "_Measures.Free Cash Flow ($B)",
-              "nativeQueryRef": "Free Cash Flow ($B)"
+              "nativeQueryRef": "Free Cash Flow ($B)",
+              "active": false
             }
           ]
         }
       }
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -170,6 +175,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

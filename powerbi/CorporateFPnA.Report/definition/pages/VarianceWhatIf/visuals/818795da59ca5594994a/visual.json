@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "818795da59ca5594994a",
   "position": {
     "x": 16,
@@ -57,7 +57,8 @@
                 }
               },
               "queryRef": "_Measures.Total Revenue ($B)",
-              "nativeQueryRef": "Total Revenue ($B)"
+              "nativeQueryRef": "Total Revenue ($B)",
+              "active": false
             },
             {
               "field": {
@@ -71,7 +72,8 @@
                 }
               },
               "queryRef": "_Measures.Operating Income ($B)",
-              "nativeQueryRef": "Operating Income ($B)"
+              "nativeQueryRef": "Operating Income ($B)",
+              "active": false
             },
             {
               "field": {
@@ -85,7 +87,8 @@
                 }
               },
               "queryRef": "_Measures.Operating Margin %",
-              "nativeQueryRef": "Operating Margin %"
+              "nativeQueryRef": "Operating Margin %",
+              "active": false
             },
             {
               "field": {
@@ -99,7 +102,8 @@
                 }
               },
               "queryRef": "_Measures.Simulated EBIT Uplift ($B)",
-              "nativeQueryRef": "Simulated EBIT Uplift ($B)"
+              "nativeQueryRef": "Simulated EBIT Uplift ($B)",
+              "active": false
             },
             {
               "field": {
@@ -113,13 +117,13 @@
                 }
               },
               "queryRef": "_Measures.Simulated EBIT ($B)",
-              "nativeQueryRef": "Simulated EBIT ($B)"
+              "nativeQueryRef": "Simulated EBIT ($B)",
+              "active": false
             }
           ]
         }
       }
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -141,6 +145,109 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "9868f4e4e8a7e4e16cfa",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "DimCompany"
+              }
+            },
+            "Property": "ticker"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "834a549c4264b732ed6f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "DimCompany"
+              }
+            },
+            "Property": "sector"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "be87d62de2f4af7e925e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Total Revenue ($B)"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a26e19346c39254ef8f3",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Operating Income ($B)"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "13f58854c158091193ab",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Operating Margin %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0c7c87880c830fd49316",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Simulated EBIT Uplift ($B)"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7bb31c0f22eee9a69ed9",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Simulated EBIT ($B)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "28022205f2625d0c92a9",
   "position": {
     "x": 16,
@@ -57,7 +57,8 @@
                 }
               },
               "queryRef": "_Measures.Operating Cash Flow ($B)",
-              "nativeQueryRef": "Operating Cash Flow ($B)"
+              "nativeQueryRef": "Operating Cash Flow ($B)",
+              "active": false
             },
             {
               "field": {
@@ -71,7 +72,8 @@
                 }
               },
               "queryRef": "_Measures.CapEx ($B)",
-              "nativeQueryRef": "CapEx ($B)"
+              "nativeQueryRef": "CapEx ($B)",
+              "active": false
             },
             {
               "field": {
@@ -85,7 +87,8 @@
                 }
               },
               "queryRef": "_Measures.CapEx % of Revenue",
-              "nativeQueryRef": "CapEx % of Revenue"
+              "nativeQueryRef": "CapEx % of Revenue",
+              "active": false
             },
             {
               "field": {
@@ -99,7 +102,8 @@
                 }
               },
               "queryRef": "_Measures.Free Cash Flow ($B)",
-              "nativeQueryRef": "Free Cash Flow ($B)"
+              "nativeQueryRef": "Free Cash Flow ($B)",
+              "active": false
             },
             {
               "field": {
@@ -113,7 +117,8 @@
                 }
               },
               "queryRef": "_Measures.FCF Margin %",
-              "nativeQueryRef": "FCF Margin %"
+              "nativeQueryRef": "FCF Margin %",
+              "active": false
             },
             {
               "field": {
@@ -127,13 +132,13 @@
                 }
               },
               "queryRef": "_Measures.Cash Conversion %",
-              "nativeQueryRef": "Cash Conversion %"
+              "nativeQueryRef": "Cash Conversion %",
+              "active": false
             }
           ]
         }
       }
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -155,6 +160,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

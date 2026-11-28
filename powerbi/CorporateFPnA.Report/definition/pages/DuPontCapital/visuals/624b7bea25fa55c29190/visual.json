@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "ROE = Net Margin \u00d7 Asset Turnover \u00d7 Financial Leverage (Equity Multiplier)",
+                    "value": "ROE = Net Margin × Asset Turnover × Financial Leverage (Equity Multiplier)",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "9.5pt",

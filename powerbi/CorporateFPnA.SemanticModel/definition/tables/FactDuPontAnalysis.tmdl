@@ -138,3 +138,4 @@ table FactDuPontAnalysis
 					Data = Source{[Schema="pbi",Item="FactDuPontAnalysis"]}[Data]
 				in
 					Data
+

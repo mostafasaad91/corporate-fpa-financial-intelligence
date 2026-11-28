@@ -46,3 +46,4 @@ table DimCompany
 					Data = Source{[Schema="pbi",Item="DimCompany"]}[Data]
 				in
 					Data
+

@@ -56,8 +56,8 @@ table DimDate
 		dataType: string
 		lineageTag: 8f201fe2-2a18-5986-b306-7f6e59bc2247
 		summarizeBy: none
-		sortByColumn: month_num
 		sourceColumn: month_name
+		sortByColumn: month_num
 
 	column is_year_end
 		dataType: boolean
@@ -74,3 +74,4 @@ table DimDate
 					Data = Source{[Schema="pbi",Item="DimDate"]}[Data]
 				in
 					Data
+

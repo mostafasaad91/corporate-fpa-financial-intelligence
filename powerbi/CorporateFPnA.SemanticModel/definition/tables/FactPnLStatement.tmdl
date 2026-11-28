@@ -68,3 +68,4 @@ table FactPnLStatement
 					Data = Source{[Schema="pbi",Item="FactPnLStatement"]}[Data]
 				in
 					Data
+

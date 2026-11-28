@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e4163c09931954b1a302",
   "position": {
     "x": 16,
@@ -57,7 +57,8 @@
                 }
               },
               "queryRef": "_Measures.P&L Actual ($B)",
-              "nativeQueryRef": "P&L Actual ($B)"
+              "nativeQueryRef": "P&L Actual ($B)",
+              "active": false
             },
             {
               "field": {
@@ -71,7 +72,8 @@
                 }
               },
               "queryRef": "_Measures.P&L Plan ($B)",
-              "nativeQueryRef": "P&L Plan ($B)"
+              "nativeQueryRef": "P&L Plan ($B)",
+              "active": false
             },
             {
               "field": {
@@ -85,7 +87,8 @@
                 }
               },
               "queryRef": "_Measures.P&L Variance ($B)",
-              "nativeQueryRef": "P&L Variance ($B)"
+              "nativeQueryRef": "P&L Variance ($B)",
+              "active": false
             },
             {
               "field": {
@@ -99,13 +102,13 @@
                 }
               },
               "queryRef": "_Measures.P&L Variance %",
-              "nativeQueryRef": "P&L Variance %"
+              "nativeQueryRef": "P&L Variance %",
+              "active": false
             }
           ]
         }
       }
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -127,6 +130,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

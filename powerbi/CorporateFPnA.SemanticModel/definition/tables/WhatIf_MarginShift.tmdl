@@ -15,3 +15,4 @@ table WhatIf_MarginShift
 	partition WhatIf_MarginShift = calculated
 		mode: import
 		source = GENERATESERIES(-500, 1000, 50)
+
